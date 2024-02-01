@@ -62,7 +62,7 @@ For starters, you must have a comma `,` between each level definition (the pair 
 > 		"Map": "ch1"
 > 	},
 > 	{
-> 		"ID": "ModAuthor_MadelinesAdventure_1",
+> 		"ID": "ModAuthor_MadelinesAdventure_2",
 > 		"Name": "Madeline's Adventure: Old Site",
 > 		"Label": "My level description again",
 > 		"Strawberries": 11,
