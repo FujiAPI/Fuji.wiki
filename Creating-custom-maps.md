@@ -48,3 +48,26 @@ For starters, you must have a comma `,` between each level definition (the pair 
 
 > [!IMPORTANT]
 > Once you're done and ready to release your map, follow the instructions for mod release in [Mod Setup Basics](https://github.com/jasminegamedev/Fuji/wiki/Mod-Setup-Basics).
+
+> [!NOTE]
+> For reference, a sample `Levels.json` file is provided below
+> ```json
+> [
+> 	{
+> 		"ID": "ModAuthor_MadelinesAdventure_1",
+> 		"Name": "Madeline's Adventure: Foresaken City",
+> 		"Label": "My level description",
+> 		"Strawberries": 16,
+> 		"Preview": "Postcards/MadelinesAdventure_1",
+> 		"Map": "ch1"
+> 	},
+> 	{
+> 		"ID": "ModAuthor_MadelinesAdventure_1",
+> 		"Name": "Madeline's Adventure: Old Site",
+> 		"Label": "My level description again",
+> 		"Strawberries": 11,
+> 		"Preview": "Postcards/MadelinesAdventure_2",
+> 		"Map": "ch2"
+> 	}
+> ]
+> ```
