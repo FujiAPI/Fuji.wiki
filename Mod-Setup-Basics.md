@@ -20,3 +20,6 @@ Additionally, Fuji will take care of importing custom dialogue and levels via th
 You may zip your mod in order to send it to others. To do this, go to your mod folder, select everything inside, right click, select "Send to", and click "Zip folder".
 
 You can then upload the resulting zip folder. Users will put this folder in their game's `Mods` directory to install your mod.
+
+> [!WARNING]
+> Ensure your mod zip is structured properly. It should be `mod.zip/textures`, `mod.zip/maps` etc. Not `mod.zip/mod/maps`.
