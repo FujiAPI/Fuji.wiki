@@ -28,7 +28,8 @@ To do this, we create a `Fuji.json` file in our mod's folder. The format of this
     "ModAuthor": "<mod-author-name>",
     "Description": "<human-readable-mod-description>",
     "Icon": "<mod-icon>",
-    "FujiRequiredVersion": "<semver>"
+    "Version": "<semver>",
+    "FujiRequiredVersion": "<semver>",
     "Dependencies": {
         "<mod-id>": "<mod-minimum-version>",
     },
@@ -37,6 +38,13 @@ To do this, we create a `Fuji.json` file in our mod's folder. The format of this
     }
 }
 ```
+
+> [!NOTE]
+> For `FujiRequiredVersion`, you'll want to put in the minimum version of Fuji required to load the mod. Generally, this would be whatever the latest version is at the time of you reading this page.
+>
+> Do note, however, that your mod will stop loading with every major version of Fuji, since those can introduce breaking changes. So, if your mod asks for Fuji `1.2.3`, expect it to not load after `2.0.0`.
+>
+> To resolve this, simply bump up the `FujiRequiredVersion` when the time comes.
 
 Fill in this file according to the guidelines. Once done, your file should look somewhat like this:
 
@@ -47,7 +55,8 @@ Fill in this file according to the guidelines. Once done, your file should look 
     "ModAuthor": "Madeline",
     "Description": "My first mod, made to learn modding with Fuji",
     "Icon": "MyModIcon",
-    "FujiRequiredVersion": "0.2.0"
+    "Version": "1.0.0",
+    "FujiRequiredVersion": "0.2.0",
     "Dependencies": {
         "OtherMod": "1.2.3",
     },
