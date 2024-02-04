@@ -42,7 +42,7 @@ Fill in this file according to the guidelines. Once done, your file should look 
 
 ```json
 {
-    "Id": "MyMod",
+    "Id": "Madeline_MyMod",
     "Name": "My First Mod",
     "ModAuthor": "Madeline",
     "Description": "My first mod, made to learn modding with Fuji",
