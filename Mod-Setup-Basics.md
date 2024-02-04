@@ -16,6 +16,57 @@ Fuji allows you to load custom assets, as long as they're in the correct place. 
 
 Additionally, Fuji will take care of importing custom dialogue and levels via the `Dialog.json` and `Levels.json` files. These are explained in their respective wiki pages.
 
+# Mod Info Format
+It's good practice to describe your mod with metadata, to give Fuji additional information about what your mod is and what it does.
+
+To do this, we create a `Fuji.json` file in our mod's folder. The format of this file is as follows:
+
+```json
+{
+    "Id": "<mod-id>",
+    "Name": "<human-readable-mod-name>",
+    "ModAuthor": "<mod-author-name>",
+    "Description": "<human-readable-mod-description>",
+    "Icon": "<mod-icon>",
+    "FujiRequiredVersion": "<semver>"
+    "Dependencies": {
+        "<mod-id>": "<mod-minimum-version>",
+    },
+    "AssetReplaceItems": {
+        "<vanilla-asset-name>": "<mod-asset-name>",
+    }
+}
+```
+
+Fill in this file according to the guidelines. Once done, your file should look somewhat like this:
+
+```json
+{
+    "Id": "MyMod",
+    "Name": "My First Mod",
+    "ModAuthor": "Madeline",
+    "Description": "My first mod, made to learn modding with Fuji",
+    "Icon": "MyModIcon",
+    "FujiRequiredVersion": "0.2.0"
+    "Dependencies": {
+        "OtherMod": "1.2.3",
+    },
+    "AssetReplaceItems": {
+        "strawberry": "CoolerStrawberry",
+    }
+}
+```
+
+> [!IMPORTANT]
+> Remember that mod IDs must be unique! To avoid conflicts, try to make your mod ID something that won't cause conflicts.
+>
+> A good way to do this is to make your mod ID `yourName_modName`.
+>
+> For example, if my name is Madeline and my mod name is CoolerStrawberry, my mod ID would be `Madeline_CoolerStrawberry`.
+
+> [!NOTE]
+> Everything in this file is optional except for `Id`, your mod ID, and `Name`, your mod name. Though, it's good practice to also include the minimum required Fuji version to avoid surprise crashes for users. You might also want to add a description and your name.
+
 # Preparing your mod for release
 You may zip your mod in order to send it to others. To do this, go to your mod folder, select everything inside, right click, select "Send to", and click "Zip folder".
 
