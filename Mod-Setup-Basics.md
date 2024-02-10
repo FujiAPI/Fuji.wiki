@@ -12,7 +12,7 @@ Fuji allows you to load custom assets, as long as they're in the correct place. 
 - `Models` for custom models
 - `Shaders`
 - `Sprites`
-- `Test` for Dialog
+- `Text` for Dialog
 - `Textures`
 
 Additionally, Fuji will take care of importing custom levels via the `Levels.json` files. It can also load custom dialog via `.json` files in the Text folder. These are explained in their respective wiki pages.
