@@ -12,12 +12,13 @@ Fuji allows you to load custom assets, as long as they're in the correct place. 
 - `Models` for custom models
 - `Shaders`
 - `Sprites`
+- `Test` for Dialog
 - `Textures`
 
-Additionally, Fuji will take care of importing custom dialogue and levels via the `Dialog.json` and `Levels.json` files. These are explained in their respective wiki pages.
+Additionally, Fuji will take care of importing custom levels via the `Levels.json` files. It can also load custom dialog via `.json` files in the Text folder. These are explained in their respective wiki pages.
 
-# Mod Info Format
-It's good practice to describe your mod with metadata, to give Fuji additional information about what your mod is and what it does.
+# Mod Info Format - Fuji.json
+Fuji **requires** you add a file to define some metadata about your mod, to give Fuji additional information about what your mod is and what it does.
 
 To do this, we create a `Fuji.json` file in our mod's folder. The format of this file is as follows:
 
@@ -42,7 +43,7 @@ To do this, we create a `Fuji.json` file in our mod's folder. The format of this
 > [!NOTE]
 > For `FujiRequiredVersion`, you'll want to put in the minimum version of Fuji required to load the mod. Generally, this would be whatever the latest version is at the time of you reading this page.
 >
-> Do note, however, that your mod will stop loading with every major version of Fuji, since those can introduce breaking changes. So, if your mod asks for Fuji `1.2.3`, expect it to not load after `2.0.0`.
+> Do note, however, that your mod will likely stop loading with every major version of Fuji, since those can introduce breaking changes. So, if your mod asks for Fuji `1.2.3`, expect it to not load after `2.0.0`.
 >
 > To resolve this, simply bump up the `FujiRequiredVersion` when the time comes.
 
@@ -74,9 +75,18 @@ Fill in this file according to the guidelines. Once done, your file should look 
 > For example, if my name is Madeline and my mod name is CoolerStrawberry, my mod ID would be `Madeline_CoolerStrawberry`.
 
 > [!NOTE]
-> Everything in this file is optional except for `Id`, your mod ID, and `Name`, your mod name. Though, it's good practice to also include the minimum required Fuji version to avoid surprise crashes for users. You might also want to add a description and your name.
+> Everything in this file is optional except for `Id`, your mod ID, and `Name`, your mod name, and the `Version`, your mod's version. Though, it's good practice to also include the minimum required Fuji version to avoid surprise crashes for users. You might also want to add a description, your name, and an icon.
 > 
 > Several of these values don't serve any purpose right now, but will be addressed in future versions of Fuji. You may add them now to future-proof your mod.
+
+# Setting up an icon
+- To set up an icon, simply place the file as a png in your Sprites folder like you would for any other sprite.
+- Then make sure the Icon Field in the Fuji.json is set to just the name of that file (not the filepath), like "MyModIcon" and not something like "Sprites/MyModIcon.png"
+
+> [!NOTE]
+> Mod Icons should generally be square, and have the same width and height. If it is not, fuji will try to make it square, so it might look squished.
+> Mod Icons are also special, in that they cannot be asset replaced. (although you shouldn't really need to do this anyway)
+
 
 # Preparing your mod for release
 You may zip your mod in order to send it to others. To do this, go to your mod folder, select everything inside, right click, select "Send to", and click "Zip folder".
