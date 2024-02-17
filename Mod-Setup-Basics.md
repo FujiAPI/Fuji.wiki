@@ -5,7 +5,7 @@ Mods are stored in the game's `Mods` directory.
 To set up a new mod, create a folder in the Mods folder. Name it something unique. Generally, something like `YourName_YourModName` works best. From here on out, "your mod folder" will refer to the folder you've created
 
 Fuji allows you to load custom assets, as long as they're in the correct place. The following folders are supported:
-- `Audio`
+- `Audio` for FMOD audio
 - `Faces` for character expressions
 - `Fonts`
 - `Maps` for your map files
@@ -14,6 +14,8 @@ Fuji allows you to load custom assets, as long as they're in the correct place. 
 - `Sprites`
 - `Text` for Dialog
 - `Textures`
+- `Sounds`
+- `Music`
 
 Additionally, Fuji will take care of importing custom levels via the `Levels.json` files. It can also load custom dialog via `.json` files in the Text folder. These are explained in their respective wiki pages.
 
