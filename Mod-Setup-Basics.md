@@ -78,8 +78,6 @@ Fill in this file according to the guidelines. Once done, your file should look 
 
 > [!NOTE]
 > Everything in this file is optional except for `Id`, your mod ID, and `Name`, your mod name, and the `Version`, your mod's version. Though, it's good practice to also include the minimum required Fuji version to avoid surprise crashes for users. You might also want to add a description, your name, and an icon.
-> 
-> Several of these values don't serve any purpose right now, but will be addressed in future versions of Fuji. You may add them now to future-proof your mod.
 
 # Setting up an icon
 - To set up an icon, simply place the file as a png in your Sprites folder like you would for any other sprite.
