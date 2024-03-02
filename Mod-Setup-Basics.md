@@ -70,9 +70,9 @@ Fill in this file according to the guidelines. Once done, your file should look 
 ```
 
 > [!IMPORTANT]
-> Remember that mod IDs must be unique! To avoid conflicts, try to make your mod ID something that won't cause conflicts.
+> Remember that mod IDs must be unique!
 >
-> A good way to do this is to make your mod ID `yourName_modName`.
+> There's several ways to achieve this, but the most common (and Fuji-approved) way is to make your mod ID `yourName_modName`.
 >
 > For example, if my name is Madeline and my mod name is CoolerStrawberry, my mod ID would be `Madeline_CoolerStrawberry`.
 
