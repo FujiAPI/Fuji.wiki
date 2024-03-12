@@ -1,12 +1,12 @@
 # Table of Contents
 
 - [Home](https://github.com/FujiAPI/Fuji/wiki)
-- [Mod Setup Basics](https://github.com/FujiAPI/Fuji/wiki/Mod-Setup-Basics)
+- [[Mod Setup Basics]]
 
 ## Tutorials
 
-- [Creating Custom Maps](https://github.com/FujiAPI/Fuji/wiki/Creating-custom-maps)
-- [Creating A Custom Skin](https://github.com/FujiAPI/Fuji/wiki/Creating-Skin-Mods)
+- [[Creating Custom Maps]]
+- [[Creating Custom Skins]]
 - [How To Asset Replace](https://github.com/FujiAPI/Fuji/wiki/How-To-Asset-Replace)
 - [[Debug Menu Reference(TODO)]]
 
