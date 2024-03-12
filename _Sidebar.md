@@ -7,7 +7,7 @@
 
 - [Creating Custom Maps](https://github.com/FujiAPI/Fuji/wiki/Creating-custom-maps)
 - [Creating A Custom Skin](https://github.com/FujiAPI/Fuji/wiki/Creating-Skin-Mods)
-- [[How To Asset Replace(TODO)]]
+- [How To Asset Replace](https://github.com/FujiAPI/Fuji/wiki/How-To-Asset-Replace)
 - [[Debug Menu Reference(TODO)]]
 
 ## Code Mods
