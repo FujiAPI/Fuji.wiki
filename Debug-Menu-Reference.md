@@ -7,7 +7,7 @@ The debug menu is off by default. To turn it on, open the pause menu, then open 
 
 Once this is enabled, you should be able to access the debug menu while in game by pressing F6.
 
-<img src="https://github.com/FujiAPI/Fuji/assets/85134947/f92c8dc6-fd77-4fc4-82cc-b986c6907a5c" width=7## 00/>
+<img src="https://github.com/FujiAPI/Fuji/assets/85134947/f92c8dc6-fd77-4fc4-82cc-b986c6907a5c" width=700/>
 
 # Debug Menu Command Reference
 This section will cover the various commands available in the Debug Menu.
