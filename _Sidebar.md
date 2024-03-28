@@ -5,6 +5,7 @@
 
 ## Contributing
 - [[Contributing Guide]]
+- [[Maintainers List]]
 
 ## Tutorials
 
