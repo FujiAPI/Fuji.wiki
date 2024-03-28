@@ -39,3 +39,15 @@ You'll also see the `Content` and `Mods` folders in the root dir. `Content` is t
 Before you even start working on your PR, it's generally a good idea to run it by the maintainers, especially if your PR is a feature implementation, or any kind of major rework. This step is important because we'd hate to see all your work go to waste just because your contribution isn't exactly what we're looking for.
 
 Now, if you really want to discuss everything over GitHub issues, *that's fine*. But we highly encourage you to join our Discord server and talk with the maintainers directly - this will likely give you a faster response than going back and forth in issue comments. We have the `@Fuji Maintainers` role, you can spot us by the purple/yellow names. Feel free to say hi!
+
+## Building your patches
+
+The build process is deliberately left simple to avoid headaches. Run `dotnet build` in the project's root directory. The resulting executable should be at `/Celeste64.Launcher/bin/.../Celeste64-Fuji.exe`.
+
+## Submitting your patches
+
+Open a new pull request. Please describe your changes as accurately as possible in the subject line and body.
+
+Please leave the "Allow maintainers to edit this pull request" option enabled. We're gonna want to go through your changes and review them, and it'll make things faster if we can just push directly to your fork.
+
+Allow some time for your changes to be reviewed and, assuming your PR passes the review, you're all done! Enjoy your Fuji contributor status, and thanks for helping us make the project better!
