@@ -3,6 +3,9 @@
 - [Home](https://github.com/FujiAPI/Fuji/wiki)
 - [[Mod Setup Basics]]
 
+## Contributing
+- [[Contributing Guide]]
+
 ## Tutorials
 
 - [[Creating Custom Maps]]
