@@ -17,7 +17,7 @@
 
 ## Code Mods
 
-- [[Code Mod Setup(TODO)]]
+- [[Code Mod Setup]]
 - [Creating Custom Actors](https://github.com/FujiAPI/Fuji/wiki/Coding-custom-entities)
 - [[Mod Settings(TODO)]]
 - [[GameMod Reference(TODO)]]
