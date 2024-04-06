@@ -1,6 +1,9 @@
 ## Intro
 
 This guide assumes you've already followed the steps in the [Mod Setup Basics](https://github.com/jasminegamedev/Fuji/wiki/Mod-Setup-Basics) page.
+
+You can also see [this page](https://github.com/FujiAPI/Level-Template) for a template level mod containing some basic levels to help you get started.
+
 All maps should be put in the `Maps` subfolder of your mod folder.
 
 The standard map editor for Celeste 64 modding is [Trenchbroom](https://trenchbroom.github.io/).
