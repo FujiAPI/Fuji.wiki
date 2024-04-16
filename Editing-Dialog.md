@@ -11,6 +11,9 @@ You'll probably want to start with writing English dialogue, then translate it l
     "ID": "<lowercase-language-name>",
     "Label": "<language-name>",
     "Font": "<font>",
+    "Strings": {
+        "<key>": "<value>",
+    },
     "Dialog": {
         "<Dialog key - must be unique>": [
             {
@@ -22,6 +25,8 @@ You'll probably want to start with writing English dialogue, then translate it l
     }
 }
 ```
+
+You can safely omit the `"Strings"` field if your mod does not add any strings operated on by code. That field is meant for modders who are adding custom text strings to the game.
 
 > [!TIP]
 > Add line breaks to your dialog by writing `\n`.
