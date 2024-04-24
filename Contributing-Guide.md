@@ -7,6 +7,7 @@ Let's set down some ground rules first:
 - Make sure your patches extend from the `dev` branch and that your PR also targets `dev`. The `main` and `beta` branches are reserved for release pushes.
 - Do not modify the vanilla gameplay. We'd like Fuji to hopefully be a speedrun/TAS-compatible mod loader. Stuff like visual/critical bug fixes and feature implementations is fine.
 - Take note of the [minimum requirements](https://github.com/FujiAPI/Fuji/wiki/Installing-Fuji#minimum-requirements) and make a good effort to adhere to them. We want Fuji to run on a very wide range of setups, both new and old, much like Celeste 64. If your patch would require us to raise these requirements by a substantial amount, it needs to go back to the drawing board.
+- We're not big fans of adding additional dependencies. If you really must, please run it by us first.
 
 ## Project Structure
 
