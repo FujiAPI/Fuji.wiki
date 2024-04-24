@@ -34,3 +34,4 @@ A: You most likely don't have the dotnet runtime installed. Follow the instructi
     ```sh
     sudo apt install -y dotnet8
     ```
+todo: install instructions for other distros, [here's a link to microsoft's docs for the time being](https://learn.microsoft.com/en-us/dotnet/core/install/linux)
