@@ -2,6 +2,7 @@
 
 - [Home](https://github.com/FujiAPI/Fuji/wiki)
 - [[Mod Setup Basics]]
+- [[Installing Fuji]]
 
 ## Contributing
 - [[Contributing Guide]]
