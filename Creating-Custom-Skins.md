@@ -10,7 +10,7 @@ To start, you'll need to know where things are stored:
 
 # 2. Adding a Skin
 
-Open up your favorite 3D modding tool and start working on a skin. It is heavily recommended that you use one of the vanilla skins (they're in the game's `/Content/Models` folder) as reference.
+Open up your favorite 3D modelling tool and start working on a skin. It is heavily recommended that you use one of the vanilla skins (they're in the game's `/Content/Models` folder) as reference.
 
 Once satisfied, export your skin as a `glb` file and put it in your mod's `Models` folder.
 
