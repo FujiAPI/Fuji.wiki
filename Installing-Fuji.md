@@ -30,7 +30,7 @@ A: You most likely don't have the dotnet runtime installed. Follow the instructi
 - Windows: [Get .NET 8.0 here.](https://dotnet.microsoft.com/en-us/download) Install the files you downloaded, and try to launch Fuji again. When in doubt, restart your PC.
 - MacOS: [Get .NET 8.0 here.](https://dotnet.microsoft.com/en-us/download) Install the files you downloaded, and try to launch Fuji again. When in doubt, restart your device.
 - Linux:
-    - Ubuntu-based distros: Run the following command to get the dotnet runtime, then run Fuji again.
+    - Debian-based distros: Run the following command to get the dotnet runtime, then run Fuji again.
     ```sh
     sudo apt install -y dotnet8
     ```
